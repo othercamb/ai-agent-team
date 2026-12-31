@@ -1,0 +1,17 @@
+# CS2 paper-trading runtime artifacts
+examples/cs2-paper-trading/db/
+examples/cs2-paper-trading/snapshots/
+examples/cs2-paper-trading/logs/
+examples/cs2-paper-trading/reports/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Editor / OS
+.DS_Store
+.idea/
+.vscode/
